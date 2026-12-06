@@ -16,3 +16,5 @@ Undo: copy app.asar.bak-original back over app.asar in
 
 
 READ THIS it wont work unless you make a new folder thats empty and link it to the recadium porject
++ GO TO https://gofile.io/d/E2K19Lvm TO GET THE RECFLARE STUDIO LANCHER THAT WILL GET MODIFYED TO BE RECADIUM INSTED OF PAYING
+
